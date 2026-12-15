@@ -2,7 +2,7 @@
   "index": "banknifty",
   "index_label": "BANK NIFTY",
   "mode": "evening",
-  "generated_ist": "2026-12-14 23:29 IST",
+  "generated_ist": "2026-12-16 03:39 IST",
   "as_of_bar": "2026-12-14",
   "close": 64391.65,
   "confidence": 0.5,
@@ -27,9 +27,9 @@
     "baseline_annual_pct": 15.4
   },
   "cpr_next": {
-    "pivot": 64324.8,
-    "tc": 64358.2,
-    "bc": 64291.3,
+    "pivot": 64324.6,
+    "tc": 64358.1,
+    "bc": 64291.0,
     "width_pct": 0.104
   },
   "direction_context": {
@@ -53,14 +53,14 @@
       "realized_ret_5d": 2.52
     },
     {
-      "date": "2022-08-30",
-      "realized_range_pct": 3.21,
-      "realized_ret_5d": -0.2
-    },
-    {
       "date": "2014-12-19",
       "realized_range_pct": 2.7,
       "realized_ret_5d": 0.27
+    },
+    {
+      "date": "2022-08-30",
+      "realized_range_pct": 3.21,
+      "realized_ret_5d": -0.2
     },
     {
       "date": "2014-04-28",
@@ -73,9 +73,9 @@
       "realized_ret_5d": -0.93
     },
     {
-      "date": "2022-09-09",
-      "realized_range_pct": 3.84,
-      "realized_ret_5d": 0.89
+      "date": "2014-04-17",
+      "realized_range_pct": 3.36,
+      "realized_ret_5d": 2.3
     }
   ]
 }
