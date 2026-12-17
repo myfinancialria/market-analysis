@@ -2,35 +2,35 @@
   "index": "banknifty",
   "index_label": "BANK NIFTY",
   "mode": "morning",
-  "generated_ist": "2026-12-16 11:43 IST",
-  "as_of_bar": "2026-12-16",
-  "close": 63509.0,
-  "confidence": 0.47,
+  "generated_ist": "2026-12-17 14:23 IST",
+  "as_of_bar": "2026-12-17",
+  "close": 63615.8,
+  "confidence": 0.46,
   "confidence_label": "MODERATE",
-  "pool_size": 2754,
+  "pool_size": 2756,
   "k": 50,
   "range_5d": {
-    "predicted_pct": 3.68,
-    "predicted_points": 2340.0,
-    "p25_pct": 2.67,
-    "p75_pct": 5.16,
-    "q80_pct": 5.84,
+    "predicted_pct": 3.28,
+    "predicted_points": 2089.0,
+    "p25_pct": 2.61,
+    "p75_pct": 4.92,
+    "q80_pct": 5.28,
     "baseline_pct": 3.61,
-    "vs_baseline_pp": 0.07,
-    "percentile": 51.0,
+    "vs_baseline_pp": -0.32,
+    "percentile": 43.0,
     "regime": "NORMAL",
-    "expected_low": 62339.0,
-    "expected_high": 64679.0
+    "expected_low": 62571.0,
+    "expected_high": 64661.0
   },
   "realized_vol_5d": {
-    "predicted_annual_pct": 15.4,
-    "baseline_annual_pct": 15.4
+    "predicted_annual_pct": 14.2,
+    "baseline_annual_pct": 15.3
   },
   "cpr_next": {
-    "pivot": 63589.4,
-    "tc": 63629.6,
-    "bc": 63549.2,
-    "width_pct": 0.126
+    "pivot": 63384.0,
+    "tc": 63499.9,
+    "bc": 63268.0,
+    "width_pct": 0.366
   },
   "direction_context": {
     "p_up_5d": 64.0,
@@ -38,14 +38,34 @@
   },
   "precedents": [
     {
-      "date": "2024-01-02",
-      "realized_range_pct": 2.57,
-      "realized_ret_5d": -1.09
+      "date": "2014-12-15",
+      "realized_range_pct": 7.07,
+      "realized_ret_5d": 2.04
     },
     {
-      "date": "2014-04-15",
-      "realized_range_pct": 5.26,
-      "realized_ret_5d": 4.31
+      "date": "2014-04-16",
+      "realized_range_pct": 6.0,
+      "realized_ret_5d": 3.75
+    },
+    {
+      "date": "2014-05-05",
+      "realized_range_pct": 9.9,
+      "realized_ret_5d": 9.35
+    },
+    {
+      "date": "2024-01-09",
+      "realized_range_pct": 2.74,
+      "realized_ret_5d": 1.87
+    },
+    {
+      "date": "2024-01-10",
+      "realized_range_pct": 4.91,
+      "realized_ret_5d": -2.74
+    },
+    {
+      "date": "2024-01-03",
+      "realized_range_pct": 2.87,
+      "realized_ret_5d": -0.72
     },
     {
       "date": "2022-08-29",
@@ -53,29 +73,9 @@
       "realized_ret_5d": 3.63
     },
     {
-      "date": "2022-09-02",
-      "realized_range_pct": 3.62,
-      "realized_ret_5d": 2.52
-    },
-    {
-      "date": "2024-01-08",
-      "realized_range_pct": 2.61,
-      "realized_ret_5d": 1.49
-    },
-    {
-      "date": "2014-06-26",
-      "realized_range_pct": 4.04,
-      "realized_ret_5d": 2.67
-    },
-    {
-      "date": "2022-09-07",
-      "realized_range_pct": 4.87,
-      "realized_ret_5d": 4.94
-    },
-    {
-      "date": "2014-12-12",
-      "realized_range_pct": 5.8,
-      "realized_ret_5d": 0.98
+      "date": "2014-04-17",
+      "realized_range_pct": 3.36,
+      "realized_ret_5d": 2.3
     }
   ]
 }
