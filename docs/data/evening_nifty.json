@@ -2,25 +2,25 @@
   "index": "nifty",
   "index_label": "NIFTY 50",
   "mode": "evening",
-  "generated_ist": "2026-12-18 23:26 IST",
+  "generated_ist": "2026-12-22 02:53 IST",
   "as_of_bar": "2026-12-18",
   "close": 25728.55,
-  "confidence": 0.45,
+  "confidence": 0.37,
   "confidence_label": "MIXED \u2014 precedents disagree on direction",
   "pool_size": 3409,
   "k": 50,
   "range_5d": {
-    "predicted_pct": 2.48,
-    "predicted_points": 637.0,
+    "predicted_pct": 2.45,
+    "predicted_points": 630.0,
     "p25_pct": 1.87,
-    "p75_pct": 3.13,
-    "q80_pct": 3.4,
+    "p75_pct": 3.08,
+    "q80_pct": 3.38,
     "baseline_pct": 2.64,
-    "vs_baseline_pp": -0.16,
-    "percentile": 44.0,
+    "vs_baseline_pp": -0.19,
+    "percentile": 43.0,
     "regime": "NORMAL",
-    "expected_low": 25410.0,
-    "expected_high": 26047.0
+    "expected_low": 25413.0,
+    "expected_high": 26044.0
   },
   "realized_vol_5d": {
     "predicted_annual_pct": 12.0,
@@ -33,7 +33,7 @@
     "width_pct": 0.122
   },
   "direction_context": {
-    "p_up_5d": 60.0,
+    "p_up_5d": 56.0,
     "disclaimer": "Direction is NOT validated out-of-sample (DESIGN.md \u00a78.1) \u2014 context only, do not trade on it."
   },
   "precedents": [
@@ -48,24 +48,14 @@
       "realized_ret_5d": -0.85
     },
     {
-      "date": "2024-01-10",
-      "realized_range_pct": 2.65,
-      "realized_ret_5d": -0.22
-    },
-    {
       "date": "2020-09-07",
       "realized_range_pct": 3.38,
       "realized_ret_5d": 0.75
     },
     {
-      "date": "2014-04-28",
-      "realized_range_pct": 1.82,
-      "realized_ret_5d": -0.68
-    },
-    {
-      "date": "2024-01-09",
-      "realized_range_pct": 3.14,
-      "realized_ret_5d": 2.26
+      "date": "2024-01-10",
+      "realized_range_pct": 2.65,
+      "realized_ret_5d": -0.22
     },
     {
       "date": "2018-09-07",
@@ -73,9 +63,19 @@
       "realized_ret_5d": -1.82
     },
     {
-      "date": "2014-05-06",
-      "realized_range_pct": 7.95,
-      "realized_ret_5d": 5.86
+      "date": "2024-01-09",
+      "realized_range_pct": 3.14,
+      "realized_ret_5d": 2.26
+    },
+    {
+      "date": "2022-08-30",
+      "realized_range_pct": 1.67,
+      "realized_ret_5d": -0.76
+    },
+    {
+      "date": "2014-04-28",
+      "realized_range_pct": 1.82,
+      "realized_ret_5d": -0.68
     }
   ]
 }
