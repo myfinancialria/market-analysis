@@ -2,38 +2,38 @@
   "index": "nifty",
   "index_label": "NIFTY 50",
   "mode": "morning",
-  "generated_ist": "2026-12-22 15:03 IST",
-  "as_of_bar": "2026-12-22",
-  "close": 25409.45,
-  "confidence": 0.42,
+  "generated_ist": "2026-12-23 14:36 IST",
+  "as_of_bar": "2026-12-23",
+  "close": 25482.1,
+  "confidence": 0.43,
   "confidence_label": "MIXED \u2014 precedents disagree on direction",
   "pool_size": 3411,
   "k": 50,
   "range_5d": {
-    "predicted_pct": 2.64,
-    "predicted_points": 670.0,
-    "p25_pct": 2.0,
+    "predicted_pct": 2.61,
+    "predicted_points": 666.0,
+    "p25_pct": 2.05,
     "p75_pct": 3.46,
     "q80_pct": 3.83,
     "baseline_pct": 2.64,
-    "vs_baseline_pp": -0.0,
-    "percentile": 50.0,
+    "vs_baseline_pp": -0.02,
+    "percentile": 49.0,
     "regime": "NORMAL",
-    "expected_low": 25074.0,
-    "expected_high": 25745.0
+    "expected_low": 25149.0,
+    "expected_high": 25815.0
   },
   "realized_vol_5d": {
-    "predicted_annual_pct": 10.5,
+    "predicted_annual_pct": 10.2,
     "baseline_annual_pct": 11.2
   },
   "cpr_next": {
-    "pivot": 25422.3,
-    "tc": 25428.7,
-    "bc": 25415.9,
-    "width_pct": 0.05
+    "pivot": 25437.2,
+    "tc": 25459.7,
+    "bc": 25414.8,
+    "width_pct": 0.176
   },
   "direction_context": {
-    "p_up_5d": 52.0,
+    "p_up_5d": 54.0,
     "disclaimer": "Direction is NOT validated out-of-sample (DESIGN.md \u00a78.1) \u2014 context only, do not trade on it."
   },
   "precedents": [
@@ -63,19 +63,19 @@
       "realized_ret_5d": -2.21
     },
     {
-      "date": "2022-08-29",
-      "realized_range_pct": 2.17,
-      "realized_ret_5d": 1.98
+      "date": "2017-04-17",
+      "realized_range_pct": 1.64,
+      "realized_ret_5d": 0.86
     },
     {
-      "date": "2017-05-24",
-      "realized_range_pct": 2.89,
-      "realized_ret_5d": 2.79
+      "date": "2014-05-05",
+      "realized_range_pct": 5.69,
+      "realized_ret_5d": 4.7
     },
     {
-      "date": "2014-05-02",
-      "realized_range_pct": 3.48,
-      "realized_ret_5d": 2.45
+      "date": "2014-05-08",
+      "realized_range_pct": 7.81,
+      "realized_ret_5d": 6.96
     }
   ]
 }
