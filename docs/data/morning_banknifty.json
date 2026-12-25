@@ -2,38 +2,38 @@
   "index": "banknifty",
   "index_label": "BANK NIFTY",
   "mode": "morning",
-  "generated_ist": "2026-12-24 14:52 IST",
+  "generated_ist": "2026-12-25 15:00 IST",
   "as_of_bar": "2026-12-24",
-  "close": 62981.55,
-  "confidence": 0.38,
+  "close": 62977.1,
+  "confidence": 0.35,
   "confidence_label": "MIXED \u2014 precedents disagree on direction",
   "pool_size": 2761,
   "k": 50,
   "range_5d": {
-    "predicted_pct": 2.86,
-    "predicted_points": 1803.0,
-    "p25_pct": 2.3,
+    "predicted_pct": 2.76,
+    "predicted_points": 1739.0,
+    "p25_pct": 2.2,
     "p75_pct": 4.24,
-    "q80_pct": 4.51,
+    "q80_pct": 4.52,
     "baseline_pct": 3.6,
-    "vs_baseline_pp": -0.74,
-    "percentile": 33.0,
+    "vs_baseline_pp": -0.84,
+    "percentile": 30.0,
     "regime": "COMPRESSED \u2014 expect a quieter tape than usual",
-    "expected_low": 62080.0,
-    "expected_high": 63883.0
+    "expected_low": 62108.0,
+    "expected_high": 63847.0
   },
   "realized_vol_5d": {
     "predicted_annual_pct": 12.2,
     "baseline_annual_pct": 15.3
   },
   "cpr_next": {
-    "pivot": 62961.0,
-    "tc": 62971.3,
+    "pivot": 62959.5,
+    "tc": 62968.3,
     "bc": 62950.7,
-    "width_pct": 0.033
+    "width_pct": 0.028
   },
   "direction_context": {
-    "p_up_5d": 46.0,
+    "p_up_5d": 50.0,
     "disclaimer": "Direction is NOT validated out-of-sample (DESIGN.md \u00a78.1) \u2014 context only, do not trade on it."
   },
   "precedents": [
